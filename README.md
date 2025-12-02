@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/9d43a31a-edf0-4534-be1a-e00870e065f0
+**URL**: https://comforting-tiramisu-fd6176.netlify.app/
 
 ## How can I edit this code?
 
@@ -10,10 +10,7 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9d43a31a-edf0-4534-be1a-e00870e065f0) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
+Simply visit the https://comforting-tiramisu-fd6176.netlify.app/
 **Use your preferred IDE**
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
@@ -62,7 +59,7 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/9d43a31a-edf0-4534-be1a-e00870e065f0) and click on Share -> Publish.
+Simply open https://comforting-tiramisu-fd6176.netlify.app/and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
 
@@ -70,4 +67,4 @@ Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Read more here: [Setting up a custom domain](https://comforting-tiramisu-fd6176.netlify.app/)
